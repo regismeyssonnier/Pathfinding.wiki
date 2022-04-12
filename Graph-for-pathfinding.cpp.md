@@ -70,3 +70,49 @@ void Init_G() {
         S_fin = 4;
     
     }
+
+```
+
+## 2. Pathfinding (Djikstra)  _[in The Main function]_
+
+This the `for` loop in the main function who updates the shortest path.
+
+
+```c++
+
+ for (int i = 0; i < G[sommet]->voisin.size(); i++) {
+                
+                if ((G[sommet]->voisin[i]->num == S_fin) && (distance == 0)) {
+                    R = S_fin;
+                    SG2[I][G[sommet]->voisin[i]->num] = sommet;
+                   
+                    break;
+                }
+                else if (!G[sommet]->voisin[i]->mark) {
+                    if (SG[I][G[sommet]->voisin[i]->num] == -1) {
+                   
+                       SG[I][G[sommet]->voisin[i]->num] = P[G[sommet]->num][G[sommet]->voisin[i]->num]+ SG[I-1][G[sommet]->num];
+                       SG2[I][G[sommet]->voisin[i]->num] = sommet;
+                    }
+                    else {
+                        if ((P[G[sommet]->num][G[sommet]->voisin[i]->num] + SG[I - 1][G[sommet]->num]) <
+                            SG[I][G[sommet]->voisin[i]->num]) {
+                            SG[I][G[sommet]->voisin[i]->num] = P[G[sommet]->num][G[sommet]->voisin[i]->num] + SG[I - 1][G[sommet]->num];
+                            SG2[I][G[sommet]->voisin[i]->num] = sommet;
+                            
+                        }
+    
+                    }
+    
+                    if (SG[I][G[sommet]->voisin[i]->num] < min) {
+                        min = SG[I][G[sommet]->voisin[i]->num];
+                        R = G[sommet]->voisin[i]->num;
+                    }
+    
+                }
+                
+                
+    
+            }
+
+
