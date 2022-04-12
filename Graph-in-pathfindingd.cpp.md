@@ -34,7 +34,7 @@ void Create_Graph(){
 
 ## 2. Pathfinding (Djikstra)
 
-The Pathfinding function retrieve the shorter path between the vertex number given in parameter.
+The `Pathfinding` function retrieve the shorter path between the vertex number given in parameter.
 
 
 ```c++
