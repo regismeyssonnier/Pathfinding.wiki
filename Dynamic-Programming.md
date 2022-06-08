@@ -4,7 +4,7 @@ This program shows the dynamic programming and find the shortest path in a grid.
 
 ## 2. How it works ? 💯 
 
-This works in finding the shortest path in a grid from the TOP-LEFT to BOTTOM-RIGHT..
+This works in finding the shortest path in a grid from the **TOP-LEFT to BOTTOM-RIGHT**.
 
 This loop in the code below **find the minimum** in _three last direction_ **UP**, **LEFT** and **UP-LEFT**, and after add it to the value of the `grid[i, j]`
 
